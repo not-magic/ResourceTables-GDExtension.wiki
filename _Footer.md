@@ -1,1 +1,1 @@
-Documentation for the **ResourceTables** GDExtension addon.
+Documentation for the **resource_tables** GDExtension addon.
