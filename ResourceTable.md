@@ -2,9 +2,8 @@
 
 **Inherits:** `Resource`
 
-A resource type that should be the basis for all resource table types
+The base class for all generated resource tables.
 
 ## Description
 
-A resource type that should be the basis for all resource table types which just tells the resource table editor to ignore this
-type as a table-edited resource.
+This class tells the resources table editor that this is not a row type.

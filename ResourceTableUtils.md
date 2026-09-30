@@ -2,6 +2,8 @@
 
 **Inherits:** `Object`
 
+Utilities to make managing resource tables easier.
+
 ## Methods
 
 <a name="method-import_csv"></a>
